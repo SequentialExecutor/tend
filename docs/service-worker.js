@@ -1,4 +1,4 @@
-const cacheName = 'tend-pwa-oauth-20261213-1';
+const cacheName = 'tend-pwa-account-email-20261213';
 const files = ["Tend.html","_expo/static/js/web/AppEntry-6fd7f8569fa9cbfaff74db393bb11efe.js","icons/tend-192.png","icons/tend-512.png","index.html","manifest.webmanifest"];
 const scope = self.registration.scope;
 const appUrl = new URL('Tend.html', scope).href;
