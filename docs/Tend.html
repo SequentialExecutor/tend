@@ -26,7 +26,12 @@
     <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icons/tend-192.png">
   <meta name="theme-color" content="#172821">
-</head>
+<style>
+body { display:flex; flex-direction:column; }
+#root { flex:1; height:auto; min-height:0; }
+.legal-links { flex-shrink:0; display:flex; justify-content:center; gap:24px; padding:6px 12px; background:#122019; font:12px/1.5 system-ui,sans-serif; }
+.legal-links a { color:#d4c38e; }
+</style></head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
@@ -34,7 +39,7 @@
       You need to enable JavaScript to run this app.
     </noscript>
     <!-- The root element for your Expo app. -->
-    <div id="root"></div>
+    <div id="root"></div><nav class="legal-links" aria-label="Legal"><a href="./privacy.html" target="_blank" rel="noopener">Privacy Policy</a><a href="./terms.html" target="_blank" rel="noopener">Terms of Service</a></nav>
   <script>
     // Public Google OAuth client ID for Tend's browser authorization.
     try {
