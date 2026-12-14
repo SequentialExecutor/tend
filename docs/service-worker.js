@@ -1,5 +1,5 @@
-const cacheName = 'tend-pwa-legal-pages-20261214';
-const files = ["privacy.html","terms.html","Tend.html","_expo/static/js/web/AppEntry-6fd7f8569fa9cbfaff74db393bb11efe.js","icons/tend-192.png","icons/tend-512.png","index.html","manifest.webmanifest"];
+const cacheName = 'tend-pwa-backend-auth-v1';
+const files = ["backend-auth.js","privacy.html","terms.html","Tend.html","_expo/static/js/web/AppEntry-backend-auth-v1.js","icons/tend-192.png","icons/tend-512.png","index.html","manifest.webmanifest"];
 const scope = self.registration.scope;
 const appUrl = new URL('Tend.html', scope).href;
 const assets = new Set(files.map(file => new URL(file, scope).href));

@@ -50,7 +50,8 @@ body { display:flex; flex-direction:column; }
       console.error('Tend could not initialize Google Drive configuration.', error);
     }
   </script>
-  <script src="./_expo/static/js/web/AppEntry-6fd7f8569fa9cbfaff74db393bb11efe.js" defer></script>
+  <script src="./backend-auth.js" defer></script>
+  <script src="./_expo/static/js/web/AppEntry-backend-auth-v1.js" defer></script>
   <script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./service-worker.js').catch(console.error);
